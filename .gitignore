@@ -1,0 +1,40 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+.idea/
+
+# Compiled objects
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+
+# Qt generated files
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.autosave
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Kiro spec metadata
+.kiro/tasks/
+
+# Dependency fetched content
+_deps/
